@@ -1,0 +1,2048 @@
+{
+  "id": "countries",
+  "title": "Countries of the World",
+  "prompt": "Name countries of the world",
+  "shortPrompt": "Countries",
+  "icon": "🌍",
+  "description": "195 sovereign nations (193 UN members + Vatican City & Palestine).",
+  "placeholder": "Type a country...",
+  "blockedTerms": [
+    "lagos",
+    "portland",
+    "perth",
+    "bali",
+    "milan",
+    "paris",
+    "london",
+    "tokyo",
+    "rome",
+    "cairo",
+    "dubai",
+    "texas",
+    "florida",
+    "california",
+    "oregon",
+    "alaska",
+    "hawaii",
+    "africa",
+    "europe",
+    "asia",
+    "antarctica",
+    "england",
+    "scotland",
+    "wales",
+    "hong kong",
+    "puerto rico",
+    "greenland",
+    "siberia",
+    "tibet",
+    "new york",
+    "chicago",
+    "miami",
+    "seattle",
+    "boston",
+    "berlin",
+    "madrid",
+    "lisbon",
+    "oslo",
+    "lima",
+    "quito",
+    "nairobi"
+  ],
+  "entries": [
+    {
+      "name": "Afghanistan",
+      "aliases": [
+        "Affghanistan",
+        "Affghanisthan",
+        "Affghaunistan",
+        "Afghania",
+        "Afghanisthan",
+        "Afghaunistan",
+        "Afghaunistaun",
+        "Afġānistān",
+        "Islamic Republic of Afghanistan"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Albania",
+      "aliases": [
+        "People's Republic of Albania",
+        "People's Socialist Republic of Albania",
+        "Republic of Albania",
+        "Republika Popullore e Shqiperise",
+        "Republika Popullore Socialiste e Shqiperise",
+        "Shqipnia",
+        "Shqipëri",
+        "Shqipëria",
+        "Shqipërisë"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Algeria",
+      "aliases": [
+        "Algérie",
+        "Djazaïr",
+        "Dzayer",
+        "People's Democratic Republic of Algeria"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Andorra",
+      "aliases": [
+        "Principality of Andorra",
+        "Principality of the Valleys of Andorra",
+        "Principat d'Andorra"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Angola",
+      "aliases": [
+        "Ngola",
+        "Republic of Angola",
+        "República de Angola"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Antigua and Barbuda",
+      "aliases": [
+        "Antigua-Barbuda"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Argentina",
+      "aliases": [
+        "Argentine Republic",
+        "Republic of Argentina",
+        "Republica Argentina"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Armenia",
+      "aliases": [
+        "Hayastan",
+        "Hayastani Hanrapetut’yun",
+        "Republic of Armenia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Australia",
+      "aliases": [
+        "Aussieland",
+        "Commonwealth of Australia",
+        "Down Under",
+        "New Holland",
+        "New Hollandia",
+        "Nova Hollandia",
+        "Stralia",
+        "Straya",
+        "Stria"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Austria",
+      "aliases": [
+        "Oesterreich",
+        "Osterreich",
+        "Republic of Austria"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Azerbaijan",
+      "aliases": [
+        "Republic of Azerbaijan"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Bahamas",
+      "aliases": [
+        "Bahama Islands",
+        "Bahamas, The",
+        "Commonwealth of The Bahamas"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Bahrain",
+      "aliases": [
+        "Bahrein Islands",
+        "Dawlat al-Bahrain",
+        "Kingdom of Bahrain",
+        "Mamlakat al-Baḥrayn"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Bangladesh",
+      "aliases": [
+        "Bangla Desh",
+        "Country of Bengal",
+        "Gônôprôjatôntri Bangladesh",
+        "Land of Bengal",
+        "People's Republic of Bangladesh"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Barbados",
+      "aliases": [
+        "BAR",
+        "Barbadoes"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Belarus",
+      "aliases": [
+        "Belorussia",
+        "Bielaruś",
+        "Bielorussia",
+        "Byeloruss",
+        "Byelorussia",
+        "Republic of Belarus",
+        "Respublika Belarus'",
+        "Respublika Bielaruś",
+        "White Russia",
+        "White Ruthenia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Belgium",
+      "aliases": [
+        "Belgie",
+        "Belgien",
+        "Belgique",
+        "Kingdom of Belgium",
+        "Koninkrijk België",
+        "Königreich Belgien",
+        "Royaume de Belgique"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Belize",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Benin",
+      "aliases": [
+        "Republic of Benin",
+        "République du Bénin"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Bhutan",
+      "aliases": [
+        "BHU",
+        "Kingdom of Bhutan"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Bolivia",
+      "aliases": [
+        "Bolivia, Plurinational State of",
+        "Buliwya",
+        "Buliwya Mamallaqta",
+        "Estado Plurinacional de Bolivia",
+        "Plurinational State of Bolivia",
+        "Republic of Bolivia",
+        "Tetã Volívia",
+        "Wuliwya",
+        "Wuliwya Suyu"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Bosnia and Herzegovina",
+      "aliases": [
+        "B&H",
+        "Bosnia and Hercegovina",
+        "Bosnia-Herzegovina"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Botswana",
+      "aliases": [
+        "Lefatshe la Botswana",
+        "Republic of Botswana"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Brazil",
+      "aliases": [
+        "Brasil",
+        "Federative Republic of Brazil",
+        "República Federativa do Brasil"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Brunei",
+      "aliases": [
+        "Brunei Darussalam",
+        "Nation of Brunei",
+        "Nation of Brunei, Abode of Peace",
+        "Nation of Brunei, the Abode of Peace",
+        "Negara Brunei Darussalam",
+        "the Abode of Peace"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Bulgaria",
+      "aliases": [
+        "Bulgarian Republic",
+        "Republic of Bulgaria"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Burkina Faso",
+      "aliases": [
+        "Republic of Burkina Faso"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Burundi",
+      "aliases": [
+        "Gouvernement du Burundi",
+        "Republic of Burundi",
+        "Republika y'Uburundi",
+        "République du Burundi"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Cambodia",
+      "aliases": [
+        "Camboya",
+        "Campuchia",
+        "Kambodzha",
+        "Kamboja",
+        "Kampuchea",
+        "Kingdom of Cambodia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Cameroon",
+      "aliases": [
+        "Republic of Cameroon",
+        "République du Cameroun"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Canada",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cape Verde",
+      "aliases": [
+        "Cabo Verde",
+        "Cape Verde Islands",
+        "Republic of Cabo Verde",
+        "Republic of Cape Verde",
+        "República de Cabo Verde"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Central African Republic",
+      "aliases": [
+        "Central Africa",
+        "République centrafricaine"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Chad",
+      "aliases": [
+        "CHA",
+        "Republic of Chad",
+        "République du Tchad",
+        "Tchad"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Chile",
+      "aliases": [
+        "CHI",
+        "Republic of Chile",
+        "República de Chile"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "China",
+      "aliases": [
+        "China PR",
+        "Mainland China",
+        "People's Republic of China",
+        "PR China",
+        "PRC",
+        "Zhongguo",
+        "Zhonghua",
+        "Zhōnghuá Rénmín Gònghéguó"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Colombia",
+      "aliases": [
+        "Republic of Colombia",
+        "República de Colombia"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Comoros",
+      "aliases": [
+        "al-Ittiḥād al-Qumurī",
+        "Juzur al-Qamar",
+        "Juzur al-Qumur",
+        "Massiwa ya komori",
+        "ouvoimoja wakomori",
+        "Udzima wa Komori",
+        "Union des Comores",
+        "Union of the Comoros"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Costa Rica",
+      "aliases": [
+        "Republic of Costa Rica",
+        "República de Costa Rica"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Croatia",
+      "aliases": [
+        "Hrvatska",
+        "Republic of Croatia",
+        "Republika Hrvatska"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Cuba",
+      "aliases": [
+        "Republic of Cuba",
+        "República de Cuba"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Cyprus",
+      "aliases": [
+        "Greek Administration of Southern Cyprus",
+        "Greek Cypriot State",
+        "Kýpros",
+        "Kıbrıs",
+        "Kıbrıs Cumhuriyeti",
+        "Republic of Cyprus"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Czechia",
+      "aliases": [
+        "Czech Republic",
+        "Česko",
+        "Česká republika"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Democratic Republic of the Congo",
+      "aliases": [
+        "COD",
+        "Congo, the Democratic Republic of the",
+        "Congo-Kinshasa",
+        "Congo-Zaire",
+        "Dem. Rep. Congo",
+        "Dem. Republic of Congo",
+        "Dem. Republic of the Congo",
+        "Democratic Republic of Congo",
+        "DR Congo",
+        "DRC",
+        "Zaire"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Denmark",
+      "aliases": [
+        "Danish Commonwealth",
+        "Danish Realm",
+        "Danmark",
+        "Danmarkar Ríki",
+        "Danmarkip Naalagaaffik",
+        "Danmarks Rige",
+        "Kingdom of Denmark",
+        "Kongeriget Danmark",
+        "Kongsríki Danmarkar",
+        "Kunngeqarfik Danmarki",
+        "Realm of Denmark"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Djibouti",
+      "aliases": [
+        "Gabuuti",
+        "Gabuutih Ummuuno",
+        "Jabuuti",
+        "Jamhuuriyadda Jabuuti",
+        "Jībūtī",
+        "Republic of Djibouti",
+        "République de Djibouti"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Dominica",
+      "aliases": [
+        "Commonwealth of Dominica",
+        "Dominique",
+        "Island of Dominica",
+        "Wai'tu kubuli"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Dominican Republic",
+      "aliases": [
+        "Dominicana",
+        "DomRep",
+        "Republica Dominicana"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Ecuador",
+      "aliases": [
+        "Republic of Ecuador",
+        "Republic of Equator",
+        "Republic of the Equator",
+        "República del Ecuador",
+        "The Ecuadorian State"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Egypt",
+      "aliases": [
+        "Arab Rep. Egypt",
+        "Arab Republic of Egypt",
+        "Misr",
+        "Rep. Egypt",
+        "Republic of Egypt"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "El Salvador",
+      "aliases": [
+        "ESA",
+        "Republic of El Salvador",
+        "República de El Salvador",
+        "Salvador"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Equatorial Guinea",
+      "aliases": [
+        "GEQ",
+        "Republic of Equatorial Guinea",
+        "República da Guiné Equatorial",
+        "República de Guinea Ecuatorial",
+        "République de Guinée équatoriale"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Eritrea",
+      "aliases": [
+        "Dawlat Iritriyá",
+        "Ertrā",
+        "Iritriyā",
+        "State of Eritrea"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Estonia",
+      "aliases": [
+        "Eesti",
+        "Eesti Vabariik",
+        "Estland",
+        "Republic of Estonia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Eswatini",
+      "aliases": [
+        "Kingdom of Eswatini",
+        "Kingdom of Swaziland",
+        "Ngwane",
+        "Swatini",
+        "Swaziland",
+        "Umbuso weSwatini",
+        "weSwatini"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Ethiopia",
+      "aliases": [
+        "Federal Democratic Republic of Ethiopia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Fiji",
+      "aliases": [
+        "Fijī Gaṇarājya",
+        "Matanitu ko Viti",
+        "Matanitu Tugalala o Viti",
+        "Republic of Fiji",
+        "Republic of the Fiji Islands",
+        "Viti"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Finland",
+      "aliases": [
+        "Finnia",
+        "Land of Thousand Lakes",
+        "Republic of Finland",
+        "Republiken Finland",
+        "Suomen tasavalta",
+        "Suomi"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "France",
+      "aliases": [
+        "French Republic",
+        "République française"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Gabon",
+      "aliases": [
+        "GAB",
+        "Gabonese Republic",
+        "Republique Gabonaise"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Gambia",
+      "aliases": [
+        "Islamic Republic of the Gambia",
+        "Republic of the Gambia"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Georgia",
+      "aliases": [
+        "Georgia (country)",
+        "Georgia (Sakartvelo)",
+        "Republic of Georgia",
+        "Sakartvelo"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Germany",
+      "aliases": [
+        "BRD",
+        "Bundesrepublik Deutschland",
+        "DEU",
+        "Federal Republic of Germany",
+        "FRG"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Ghana",
+      "aliases": [
+        "Republic of Ghana"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Greece",
+      "aliases": [
+        "Elláda",
+        "Greek Republic",
+        "Hellas, Greece",
+        "Hellenic Republic"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Grenada",
+      "aliases": [
+        "GRN"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Guatemala",
+      "aliases": [
+        "GTM",
+        "Republic of Guatemala"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Guinea",
+      "aliases": [
+        "GUI",
+        "Guinea-Conakry",
+        "Republic of Guinea",
+        "République de Guinée"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Guinea-Bissau",
+      "aliases": [
+        "GBS",
+        "Republic of Guinea-Bissau",
+        "República da Guiné-Bissau"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Guyana",
+      "aliases": [
+        "Co-operative Republic of Guyana",
+        "Republic of Guyana"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Haiti",
+      "aliases": [
+        "Ayiti",
+        "HAI",
+        "Haitian Republic",
+        "Hayti",
+        "Repiblik Ayiti",
+        "Republic of Haiti",
+        "République d'Haïti"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Honduras",
+      "aliases": [
+        "HON",
+        "Honduran Republic",
+        "Republic of Honduras",
+        "República de Honduras"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Hungary",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Iceland",
+      "aliases": [
+        "Icelandic republic",
+        "Isl.",
+        "Island",
+        "Lýðveldið Ísland",
+        "Republic of Iceland",
+        "Ysland"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "India",
+      "aliases": [
+        "Al Hind",
+        "Bharat Ganarajya",
+        "Bharat Ganrajya",
+        "Bharata",
+        "Bharatvarsh",
+        "Bhārat",
+        "Hindoostan",
+        "Hindustan",
+        "Indostan",
+        "Republic of India",
+        "Tenjiku",
+        "Tianzhu"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Indonesia",
+      "aliases": [
+        "Republic of Indonesia",
+        "Republik Indonesia"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Iran",
+      "aliases": [
+        "Iran, Islamic Republic of",
+        "IRI",
+        "Islamic Rep. Iran",
+        "Islamic Republic of Iran",
+        "Jomhuri-ye Eslāmi-ye Irān",
+        "Persia"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Iraq",
+      "aliases": [
+        "Jumhūriyyat al-‘Irāq",
+        "Republic of Iraq"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Ireland",
+      "aliases": [
+        "Irish Republic",
+        "Poblacht na hÉireann",
+        "Republic of Ireland",
+        "Southern Ireland",
+        "Éire"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Israel",
+      "aliases": [
+        "Medīnat Yisrā'el",
+        "State of Israel",
+        "Yisrael"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Italy",
+      "aliases": [
+        "Italian Republic",
+        "Repubblica italiana",
+        "Republic of Italy"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Ivory Coast",
+      "aliases": [
+        "Cote d'Ivoire",
+        "Cote d'lvoire",
+        "Cote Ivoire",
+        "Republic of Cote d'Ivoire",
+        "Republic of Ivory Coast",
+        "Republic of the Ivory Coast",
+        "République de Côte d'Ivoire"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Jamaica",
+      "aliases": [
+        "Commonwealth of Jamaica"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Japan",
+      "aliases": [
+        "Iapan",
+        "Iapon",
+        "Land of Rising Sun",
+        "Land of the Rising Sun",
+        "Nihon",
+        "Nihon-koku",
+        "Nippon",
+        "Nippon-koku",
+        "State of Japan"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Jordan",
+      "aliases": [
+        "al-Mamlakah al-Urdunīyah al-Hāshimīyah",
+        "Giordania",
+        "Hashemite Kingdom of Jordan",
+        "HKJ",
+        "Kingdom of Jordan",
+        "State of Jordan",
+        "Yarden"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Kazakhstan",
+      "aliases": [
+        "Qazaqstan",
+        "Qazaqstan Respublïkası",
+        "Republic of Kazakhstan",
+        "Republic of Qazaqstan",
+        "Respublika Kazakhstan"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Kenya",
+      "aliases": [
+        "Jamhuri ya Kenya",
+        "Republic of Kenya"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Kiribati",
+      "aliases": [
+        "Independent and Sovereign Republic of Kiribati",
+        "Republic of Kiribati",
+        "Ribaberiki Kiribati"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Kuwait",
+      "aliases": [
+        "Dawlat al-Kuwait",
+        "State of Kuwait"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Kyrgyzstan",
+      "aliases": [
+        "Kyrgyz Republic",
+        "Kyrgyz Respublikasy"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Laos",
+      "aliases": [
+        "Lao",
+        "Lao PDR",
+        "Lao People's Democratic Republic",
+        "Sathalanalat Paxathipatai Paxaxon Lao"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Latvia",
+      "aliases": [
+        "Latveja",
+        "Latvejas Republika",
+        "Latvian Republic",
+        "Latvija",
+        "Latvijas Republika",
+        "Republic of Latvia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Lebanon",
+      "aliases": [
+        "Al-Jumhūrīyah Al-Libnānīyah",
+        "Lebanese Republic",
+        "Lubnan",
+        "Republic of Lebanon",
+        "State of Lebanon"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Lesotho",
+      "aliases": [
+        "Kingdom of Lesotho",
+        "Muso oa Lesotho",
+        "The Mountain Kingdom"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Liberia",
+      "aliases": [
+        "Liber",
+        "Republic of Liberia"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Libya",
+      "aliases": [
+        "Dawlat Libya",
+        "LBA",
+        "State of Libya"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Liechtenstein",
+      "aliases": [
+        "Fürstentum Liechtenstein",
+        "Principality of Liechtenstein"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Lithuania",
+      "aliases": [
+        "Lietuvos Respublika",
+        "Republic of Lithuania"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Luxembourg",
+      "aliases": [
+        "Grand Duchy of Luxembourg",
+        "Grand-Duché de Luxembourg",
+        "Groussherzogtum Lëtzebuerg",
+        "Großherzogtum Luxemburg"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Madagascar",
+      "aliases": [
+        "Malagascar",
+        "Malagaskar",
+        "Repoblikan'i Madagasikara",
+        "Republic of Madagascar",
+        "République de Madagascar"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Malawi",
+      "aliases": [
+        "Republic of Malawi"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Malaysia",
+      "aliases": [
+        "Federation of Malaysia",
+        "Malaysia Federation"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Maldives",
+      "aliases": [
+        "Dhivehi Raajjeyge Jumhooriyya",
+        "Maldive Islands",
+        "MDV",
+        "Republic of Maldives",
+        "Republic of the Maldives"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Mali",
+      "aliases": [
+        "Republic of Mali",
+        "République du Mali"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Malta",
+      "aliases": [
+        "Repubblika ta' Malta",
+        "Republic of Malta"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Marshall Islands",
+      "aliases": [
+        "Aolepān Aorōkin M̧ajeļ",
+        "Republic of the Marshall Islands"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Mauritania",
+      "aliases": [
+        "Agawej",
+        "Gannaar",
+        "Islamic Republic of Mauritania",
+        "Mauretania",
+        "Moritani",
+        "Muritanya",
+        "Murutaane"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Mauritius",
+      "aliases": [
+        "Maurice",
+        "Moris",
+        "MRI",
+        "Republic of Mauritius",
+        "République de Maurice"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Mexico",
+      "aliases": [
+        "Estados Unidos Mexicanos",
+        "Mexican Republic",
+        "Mexican United States",
+        "Mexicanos",
+        "MXN",
+        "United Mexican States",
+        "United States of Mexico",
+        "US of M"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Micronesia",
+      "aliases": [
+        "Fed. Sts. Micronesia",
+        "Fed. Sts. of Micronesia",
+        "Federated States of Micronesia",
+        "Federated States of Micronesia, FSM",
+        "FSM",
+        "Micronesia, Federated States of"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Moldova",
+      "aliases": [
+        "Moldova, Republic of",
+        "Republic of Moldova",
+        "Republica Moldova"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Monaco",
+      "aliases": [
+        "Fort-Hercule",
+        "Mùnegu",
+        "Principality and Diocese of Monaco",
+        "Principality of Monaco",
+        "Principato di Monaco",
+        "Principauté de Monaco",
+        "Prinçipatu de Mùnegu"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Mongolia",
+      "aliases": [
+        "Mongol State",
+        "State of Mongolia"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Montenegro",
+      "aliases": [
+        "Cernogoria",
+        "Crna Gora",
+        "Republic of Montenegro"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Morocco",
+      "aliases": [
+        "Al-Mamlakah al-Maġribiyah",
+        "al-Maġrib",
+        "Kingdom of Morocco",
+        "Lmaġrib",
+        "Maroc",
+        "Marocco"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Mozambique",
+      "aliases": [
+        "Moçambique",
+        "Republic of Mozambique",
+        "República de Moçambique"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Myanmar",
+      "aliases": [
+        "Birmania",
+        "Burma",
+        "MMR",
+        "Pyidaunzu Thanmăda Myăma Nainngandaw",
+        "Republic of the Union of Myanmar",
+        "Union of Burma"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Namibia",
+      "aliases": [
+        "Namibië",
+        "Republic of Namibia"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Nauru",
+      "aliases": [
+        "Naoero",
+        "Pleasant Island",
+        "Republic of Naoero",
+        "Republic of Nauru",
+        "Ripublik Naoero"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Nepal",
+      "aliases": [
+        "Bal-bo",
+        "Bal-po'i yul",
+        "Bal-yul",
+        "Balbo",
+        "Balpo",
+        "Balpo-yul",
+        "Federal Democratic Republic of Nepal",
+        "Loktāntrik Ganatantra Nepāl",
+        "Naipala",
+        "Naipál",
+        "Ne-pel",
+        "Necbal",
+        "Nehpal",
+        "Nei-pal",
+        "Nekbal",
+        "Nekpal",
+        "Nepall",
+        "Nepaul",
+        "Nercerri",
+        "Ni-po-lo",
+        "Ni-po-louo",
+        "Niepal",
+        "Nipal",
+        "Népaal",
+        "Pa-eul-pou",
+        "Pa-le-pou",
+        "Pa-lo-pou",
+        "Pai-pou",
+        "Palpa",
+        "Palpou"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Netherlands",
+      "aliases": [
+        "Holland",
+        "Kingdom of Netherlands",
+        "Kingdom of the Netherlands",
+        "Nederland",
+        "Nederlanden"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "New Zealand",
+      "aliases": [
+        "Aotearoa",
+        "Aotearoa New Zealand",
+        "Dominion of New Zealand",
+        "NZL"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Nicaragua",
+      "aliases": [
+        "NCA",
+        "NIC",
+        "Republic of Nicaragua",
+        "República de Nicaragua"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Niger",
+      "aliases": [
+        "Nijar",
+        "Republic Niger",
+        "Republic of Niger",
+        "Republic of the Niger"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Nigeria",
+      "aliases": [
+        "Federal Republic of Nigeria",
+        "Naija",
+        "Naíjíríà",
+        "Nijeriya"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "North Korea",
+      "aliases": [
+        "Chosŏn Minjujuŭi Inmin Konghwaguk",
+        "Democratic People's Republic of Korea",
+        "DPR Korea",
+        "DPRK",
+        "Korea, Democratic People's Republic of",
+        "N. Korea"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "North Macedonia",
+      "aliases": [
+        "Former Yugoslav Republic of Macedonia",
+        "FYR Macedonia",
+        "Macedonia",
+        "Macedonia, The Former Yugoslav Republic of",
+        "Makedonia",
+        "MKD",
+        "Republic of Macedonia",
+        "Republic of North Macedonia"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Norway",
+      "aliases": [
+        "Kingdom of Norway",
+        "Kongeriket Noreg",
+        "Kongeriket Norge",
+        "Noreg",
+        "Norge"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Oman",
+      "aliases": [
+        "omn",
+        "Sultanate of Oman",
+        "Uman"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Pakistan",
+      "aliases": [
+        "Hồi Quốc",
+        "Islamic Republic of Pakistan",
+        "Islāmī Jumhūriya'eh Pākistān",
+        "Republic of Pakistan",
+        "Tây Hồi"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Palau",
+      "aliases": [
+        "Belau",
+        "Beluu er a Belau",
+        "Peeloo",
+        "Pelew",
+        "Pelew islands",
+        "Pellew",
+        "Republic of Belau",
+        "Republic of Palau"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Palestine",
+      "aliases": [
+        "Dawlat Filasṭin",
+        "Palestine, State of",
+        "PSE",
+        "State of Palestine"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Panama",
+      "aliases": [
+        "Republic of Panama",
+        "República de Panamá"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Papua New Guinea",
+      "aliases": [
+        "Independen Stet bilong Papua Niugini",
+        "Independent State of Papua New Guinea"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Paraguay",
+      "aliases": [
+        "Heart of South America",
+        "Republic of Paraguay",
+        "República del Paraguay",
+        "Tetã Paraguái"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Peru",
+      "aliases": [
+        "Republic of Peru",
+        "Republica del Peru"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Philippines",
+      "aliases": [
+        "Philippine Islands",
+        "Republic of the Philippines",
+        "Repúblika ng Pilipinas"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Poland",
+      "aliases": [
+        "Republic of Poland",
+        "Rzeczpospolita Polska"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Portugal",
+      "aliases": [
+        "POR",
+        "Portuguesa",
+        "Portuguese Republic",
+        "República Portuguesa"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Qatar",
+      "aliases": [
+        "Dawlat Qaṭar",
+        "qat",
+        "State of Qatar"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Republic of the Congo",
+      "aliases": [
+        "Congo",
+        "Congo Republic",
+        "Congo-Brazzaville",
+        "Rep. Congo",
+        "Republic of Congo",
+        "Republique du Congo"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Romania",
+      "aliases": [
+        "Roumania",
+        "Rumania"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Russia",
+      "aliases": [
+        "Russian Federation"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Rwanda",
+      "aliases": [
+        "Republic of Rwanda",
+        "Repubulika y'u Rwanda",
+        "République du Rwanda",
+        "The Land of a Thousand Hills"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Saint Kitts and Nevis",
+      "aliases": [
+        "Federation of Saint Christopher and Nevis",
+        "Federation of Saint Kitts and Nevis",
+        "Kitts & Nevis",
+        "Saint Christopher and Nevis",
+        "St Kitts & Nevis"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Saint Lucia",
+      "aliases": [
+        "Hewanorra",
+        "Iyonola",
+        "lca",
+        "St Lucia"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Saint Vincent and the Grenadines",
+      "aliases": [
+        "Saint Vincent",
+        "St Vincent",
+        "St Vincent and the Grenadines",
+        "vct"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Samoa",
+      "aliases": [
+        "Independent State of Samoa",
+        "Western Samoa"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "San Marino",
+      "aliases": [
+        "Most Serene Republic of San Marino",
+        "Repubblica di San Marino",
+        "Republic of San Marino"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Saudi Arabia",
+      "aliases": [
+        "Al-Mamlakah al-‘Arabiyyah as-Su‘ūdiyyah",
+        "Kingdom of Saudi Arabia",
+        "Saudi"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Senegal",
+      "aliases": [
+        "Republic of Senegal",
+        "République du Sénégal"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Serbia",
+      "aliases": [
+        "Republic of Serbia",
+        "Republika Srbija",
+        "Srbija"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Seychelles",
+      "aliases": [
+        "Repiblik Sesel",
+        "Republic of Seychelles",
+        "République des Seychelles",
+        "SEY"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Sierra Leone",
+      "aliases": [
+        "Republic of Sierra Leone",
+        "SLE"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Singapore",
+      "aliases": [
+        "Garden City",
+        "Lion City",
+        "Republic of Singapore",
+        "Republik Singapura",
+        "S'pore",
+        "Singapore City",
+        "Singapura"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Slovakia",
+      "aliases": [
+        "Slovak Republic",
+        "Slovenská republika",
+        "SVK"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Slovenia",
+      "aliases": [
+        "Republic of Slovenia",
+        "Republika Slovenija",
+        "slo",
+        "Slovenija",
+        "svn"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Solomon Islands",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Somalia",
+      "aliases": [
+        "aṣ-Ṣūmāl",
+        "Federal Republic of Somalia",
+        "Jamhuuriyadda Federaalka Soomaaliya",
+        "Jumhūriyyat aṣ-Ṣūmāl al-Fiderāliyya"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "South Africa",
+      "aliases": [
+        "Republic of South Africa",
+        "RSA",
+        "Suid-Afrika",
+        "zaf"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "South Korea",
+      "aliases": [
+        "Choson",
+        "Daehan Minguk",
+        "Daehanminguk",
+        "Hanguk",
+        "Korea (South)",
+        "Korea Republic",
+        "Korea, Republic of",
+        "Rep. Korea",
+        "Republic of Korea",
+        "S. Korea",
+        "Silla"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "South Sudan",
+      "aliases": [
+        "Republic of South Sudan",
+        "Southern Sudan"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Spain",
+      "aliases": [
+        "Kingdom of Spain",
+        "Reino de España"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Sri Lanka",
+      "aliases": [
+        "Ceylan",
+        "Ceylon",
+        "Democratic Socialist Republic of Sri Lanka",
+        "ilaṅkai",
+        "Lanka, Sri",
+        "lke",
+        "Serendib",
+        "SRI",
+        "Srilanka",
+        "Taprobane"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Sudan",
+      "aliases": [
+        "al-Sudan",
+        "as-Sudan",
+        "Jumhūrīyat as-Sūdān",
+        "North Sudan",
+        "Republic of Sudan",
+        "Republic of the Sudan",
+        "Soudan",
+        "SUD"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Suriname",
+      "aliases": [
+        "Dutch Guiana",
+        "Republic of Surinam",
+        "Republic of Suriname",
+        "Republiek Suriname",
+        "Sarnam",
+        "Sranangron",
+        "Surinam",
+        "Surrinam"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Sweden",
+      "aliases": [
+        "Kingdom of Sweden",
+        "Konungariket Sverige",
+        "Swedish Kingdom"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Switzerland",
+      "aliases": [
+        "Confoederatio Helvetica",
+        "Schweiz",
+        "Suisse",
+        "Svizra",
+        "Svizzera",
+        "Swiss",
+        "Swiss Confederation"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Syria",
+      "aliases": [
+        "Syrian Arab Republic",
+        "Sūriyā"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "São Tomé and Príncipe",
+      "aliases": [
+        "Democratic Republic of São Tomé and Príncipe",
+        "República Democrática de São Tomé e Príncipe",
+        "São Tomé og Príncipe"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Tajikistan",
+      "aliases": [
+        "Republic of Tajikistan",
+        "Toçikiston",
+        "Çumhuriyi Toçikiston"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tanzania",
+      "aliases": [
+        "Jamhuri ya Muungano wa Tanzania",
+        "Tanzania, United Republic of",
+        "tza",
+        "United Republic of Tanganyika and Zanzibar",
+        "United Republic of Tanzania"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Thailand",
+      "aliases": [
+        "Kingdom of Siam",
+        "Kingdom of Thailand",
+        "Prathet",
+        "Prathet Thai",
+        "Ratcha Anachak Thai",
+        "Siam",
+        "Thai"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Timor-Leste",
+      "aliases": [
+        "Democratic Republic of Timor-Leste",
+        "East Timor",
+        "República Democrática de Timor-Leste",
+        "Repúblika Demokrátika Timór-Leste",
+        "Timor",
+        "Timor Lorosae"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Togo",
+      "aliases": [
+        "République Togolaise",
+        "Togolese",
+        "Togolese Republic"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Tonga",
+      "aliases": [
+        "Friendly Islands",
+        "Kingdom of Tonga",
+        "Tonga Islands"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Trinidad and Tobago",
+      "aliases": [
+        "Republic of Trinidad and Tobago"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tunisia",
+      "aliases": [
+        "al-Jumhūriyyah at-Tūnisiyyah",
+        "Republic of Tunisia",
+        "Tunisian Republic"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Turkmenistan",
+      "aliases": [
+        "Turkmenia"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tuvalu",
+      "aliases": [
+        "Ellice Islands",
+        "TUV"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Türkiye",
+      "aliases": [
+        "Republic of Turkey",
+        "Republic of Türkiye",
+        "Turkey",
+        "Türkiye Cumhuriyeti"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Uganda",
+      "aliases": [
+        "Jamhuri ya Uganda",
+        "Ouganda",
+        "Pearl of Africa",
+        "Republic of Uganda",
+        "Ugandah"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Ukraine",
+      "aliases": [
+        "Ukr.",
+        "Ukrainia",
+        "Ukrayina",
+        "Ukraïna"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "United Arab Emirates",
+      "aliases": [
+        "Emirates",
+        "UAE"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "United Kingdom",
+      "aliases": [
+        "G B",
+        "Great Britain",
+        "Great Britain and Northern Ireland",
+        "U K",
+        "UK"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "United States",
+      "aliases": [
+        "America",
+        "Merica",
+        "Murica",
+        "the States",
+        "U. S.",
+        "U. S. A.",
+        "United States of America",
+        "US",
+        "US of A",
+        "US of America",
+        "USA"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Uruguay",
+      "aliases": [
+        "Eastern Republic of Uruguay",
+        "Oriental Republic of Uruguay",
+        "República Oriental del Uruguay",
+        "URU"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Uzbekistan",
+      "aliases": [
+        "O‘zbekiston Respublikasi",
+        "Republic of Uzbekistan"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Vanuatu",
+      "aliases": [
+        "Republic of Vanuatu",
+        "Ripablik blong Vanuatu",
+        "République de Vanuatu",
+        "vut"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Vatican City",
+      "aliases": [
+        "Città del Vaticano",
+        "Holy See",
+        "Holy See (Vatican City State)",
+        "Papal State",
+        "State of Vatican City",
+        "Stato della Città del Vaticano",
+        "Status Civitatis Vaticanae",
+        "Vatican",
+        "Vatican City State"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Venezuela",
+      "aliases": [
+        "Bolivarian Republic of Venezuela",
+        "BR Venezuela",
+        "Republic of Venezuela",
+        "República Bolivariana de Venezuela",
+        "Venezuela, Bolivarian Republic of"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Vietnam",
+      "aliases": [
+        "Cộng hòa Xã hội chủ nghĩa Việt Nam",
+        "Socialist Republic of Viet Nam",
+        "Socialist Republic of Vietnam",
+        "SRV",
+        "VIE",
+        "Viet Nam",
+        "VNM"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Yemen",
+      "aliases": [
+        "al-Jumhūriyyah al-Yamaniyyah",
+        "Rep. Yemen",
+        "Republic of Yemen",
+        "Yemeni Republic"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Zambia",
+      "aliases": [
+        "Republic of Zambia",
+        "Zed"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Zimbabwe",
+      "aliases": [
+        "Republic of Zimbabwe",
+        "Rhodesia",
+        "Southern Rhodesia",
+        "Zimbabwe Rhodesia"
+      ],
+      "tier": 2
+    }
+  ]
+}

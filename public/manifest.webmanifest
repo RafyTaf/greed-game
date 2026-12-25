@@ -1,0 +1,30 @@
+{
+  "name": "GREED — Push-Your-Luck Daily Trivia",
+  "short_name": "GREED",
+  "description": "Stack rare answers to grow your pot. Cash out before one wrong guess wipes it all.",
+  "start_url": "/greed-game/",
+  "scope": "/greed-game/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": [
+    {
+      "src": "/greed-game/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/greed-game/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/greed-game/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

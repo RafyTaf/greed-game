@@ -1,0 +1,1887 @@
+{
+  "id": "cities",
+  "title": "World Capitals & Major Cities",
+  "prompt": "Name world capitals & major cities",
+  "shortPrompt": "World Cities",
+  "icon": "🏙️",
+  "description": "250+ world capitals and iconic global cities from NYC to Ngerulmud.",
+  "placeholder": "Type a city...",
+  "blockedTerms": [
+    "france",
+    "brazil",
+    "japan",
+    "canada",
+    "texas",
+    "florida",
+    "california",
+    "europe",
+    "africa",
+    "asia"
+  ],
+  "entries": [
+    {
+      "name": "New York City",
+      "aliases": [
+        "New York",
+        "NYC"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "London",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Paris",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Tokyo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Los Angeles",
+      "aliases": [
+        "LA"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Rome",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Madrid",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Barcelona",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Berlin",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Sydney",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Toronto",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Chicago",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Miami",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Las Vegas",
+      "aliases": [
+        "Vegas"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "San Francisco",
+      "aliases": [
+        "SF"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Washington, D.C.",
+      "aliases": [
+        "Washington DC",
+        "DC",
+        "Washington"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Dubai",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Singapore",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Hong Kong",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Seoul",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Beijing",
+      "aliases": [
+        "Peking"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Shanghai",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Moscow",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Amsterdam",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cairo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Istanbul",
+      "aliases": [
+        "Constantinople"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Bangkok",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Mexico City",
+      "aliases": [
+        "CDMX"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Rio de Janeiro",
+      "aliases": [
+        "Rio"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Buenos Aires",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Athens",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Venice",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Milan",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Boston",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Seattle",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Houston",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Dallas",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Atlanta",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Orlando",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Philadelphia",
+      "aliases": [
+        "Philly"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Mumbai",
+      "aliases": [
+        "Bombay"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "New Delhi",
+      "aliases": [
+        "Delhi"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Dublin",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Lisbon",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Vienna",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Prague",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Stockholm",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Jerusalem",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Honolulu",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Melbourne",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Vancouver",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Montreal",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Ottawa",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sao Paulo",
+      "aliases": [
+        "São Paulo"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Lima",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bogota",
+      "aliases": [
+        "Bogotá"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Santiago",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Havana",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cancun",
+      "aliases": [
+        "Cancún"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Guadalajara",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Monterrey",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Phoenix",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Denver",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Austin",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "San Diego",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Nashville",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "New Orleans",
+      "aliases": [
+        "NOLA"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Detroit",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Minneapolis",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Portland",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Charlotte",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tampa",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Pittsburgh",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cleveland",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Baltimore",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "San Antonio",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Munich",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Frankfurt",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Hamburg",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cologne",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Florence",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Naples",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Zurich",
+      "aliases": [
+        "Zürich"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Geneva",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Brussels",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Copenhagen",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Oslo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Helsinki",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Reykjavik",
+      "aliases": [
+        "Reykjavík"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Warsaw",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Krakow",
+      "aliases": [
+        "Kraków"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Budapest",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bucharest",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kyiv",
+      "aliases": [
+        "Kiev"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Saint Petersburg",
+      "aliases": [
+        "St Petersburg",
+        "Leningrad"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Edinburgh",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Manchester",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Liverpool",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Glasgow",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Birmingham",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Marseille",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lyon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Nice",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Seville",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Valencia",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Porto",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Osaka",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kyoto",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Hiroshima",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Taipei",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Manila",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Jakarta",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kuala Lumpur",
+      "aliases": [
+        "KL"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Ho Chi Minh City",
+      "aliases": [
+        "Saigon"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Hanoi",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bangalore",
+      "aliases": [
+        "Bengaluru"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Kolkata",
+      "aliases": [
+        "Calcutta"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Chennai",
+      "aliases": [
+        "Madras"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Karachi",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lahore",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Islamabad",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Dhaka",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kathmandu",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Riyadh",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Abu Dhabi",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Doha",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tel Aviv",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tehran",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Baghdad",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Beirut",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Amman",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Damascus",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Johannesburg",
+      "aliases": [
+        "Joburg"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Cape Town",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Nairobi",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lagos",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Casablanca",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Marrakesh",
+      "aliases": [
+        "Marrakech"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Tunis",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Algiers",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Addis Ababa",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Auckland",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Wellington",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Brisbane",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Perth",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Canberra",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Calgary",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Edmonton",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Quebec City",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Winnipeg",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Brasilia",
+      "aliases": [
+        "Brasília"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Medellin",
+      "aliases": [
+        "Medellín"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Cartagena",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Quito",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Caracas",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Montevideo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Asuncion",
+      "aliases": [
+        "Asunción"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "La Paz",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Panama City",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "San Jose",
+      "aliases": [
+        "San José"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Santo Domingo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kingston",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Nassau",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "San Juan",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Guatemala City",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Managua",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tegucigalpa",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "San Salvador",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sofia",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Belgrade",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Zagreb",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Ljubljana",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bratislava",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sarajevo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tirana",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Skopje",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tallinn",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Riga",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Vilnius",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Minsk",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tbilisi",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Yerevan",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Baku",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Nicosia",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Valletta",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Luxembourg City",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bern",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Basel",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Antwerp",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rotterdam",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "The Hague",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Gothenburg",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Malmo",
+      "aliases": [
+        "Malmö"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Bergen",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Salzburg",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Innsbruck",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bologna",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Turin",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Palermo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bilbao",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Malaga",
+      "aliases": [
+        "Málaga"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Granada",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bordeaux",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Toulouse",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Strasbourg",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Belfast",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cardiff",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bristol",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Leeds",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Thessaloniki",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Ankara",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Izmir",
+      "aliases": [
+        "İzmir"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Busan",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Incheon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sapporo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Nagoya",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Fukuoka",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Yokohama",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Shenzhen",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Guangzhou",
+      "aliases": [
+        "Canton"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Chengdu",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Chongqing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Wuhan",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Nanjing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Xi'an",
+      "aliases": [
+        "Xian"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Hangzhou",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tianjin",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Hyderabad",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pune",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Ahmedabad",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Jaipur",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Colombo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Phnom Penh",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Yangon",
+      "aliases": [
+        "Rangoon"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Ulaanbaatar",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Almaty",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Astana",
+      "aliases": [
+        "Nur-Sultan"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tashkent",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Muscat",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kuwait City",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Manama",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Jeddah",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Mecca",
+      "aliases": [
+        "Makkah"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Medina",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Alexandria",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Accra",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Abuja",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kinshasa",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Dar es Salaam",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kampala",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Dakar",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kigali",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Harare",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lusaka",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pretoria",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Durban",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Adelaide",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Christchurch",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Chisinau",
+      "aliases": [
+        "Chișinău"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Podgorica",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pristina",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Andorra la Vella",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Vaduz",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Torshavn",
+      "aliases": [
+        "Tórshavn"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Nuuk",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bishkek",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dushanbe",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ashgabat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Vientiane",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Thimphu",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Male",
+      "aliases": [
+        "Malé"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Bandar Seri Begawan",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Naypyidaw",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dili",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Suva",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Port Moresby",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Apia",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Nuku'alofa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Honiara",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Port Vila",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Georgetown",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Paramaribo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Belmopan",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Port of Spain",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bridgetown",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Castries",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sucre",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Luanda",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Maputo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Windhoek",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gaborone",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Antananarivo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bamako",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ouagadougou",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Niamey",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "N'Djamena",
+      "aliases": [
+        "Ndjamena"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Khartoum",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Juba",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Asmara",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Mogadishu",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Djibouti City",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Libreville",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Yaounde",
+      "aliases": [
+        "Yaoundé"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Brazzaville",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Abidjan",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Yamoussoukro",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Conakry",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Freetown",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Monrovia",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Lome",
+      "aliases": [
+        "Lomé"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Cotonou",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Porto-Novo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Nouakchott",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Banjul",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Praia",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Port Louis",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Victoria",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Rabat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Fez",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tripoli",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sanaa",
+      "aliases": [
+        "Sana'a"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Gitega",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Dodoma",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Lilongwe",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Maseru",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Mbabane",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Malabo",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bangui",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bissau",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Moroni",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Sao Tome",
+      "aliases": [
+        "São Tomé"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Palikir",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Ngerulmud",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Majuro",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Tarawa",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Funafuti",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Yaren",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Basseterre",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kingstown",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Roseau",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Saint George's",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Timbuktu",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Samarkand",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bukhara",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Ushuaia",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Longyearbyen",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Yakutsk",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Vladivostok",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Novosibirsk",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Manaus",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Cusco",
+      "aliases": [
+        "Cuzco"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Valparaiso",
+      "aliases": [
+        "Valparaíso"
+      ],
+      "tier": 5
+    }
+  ]
+}

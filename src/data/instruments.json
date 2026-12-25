@@ -1,0 +1,1242 @@
+{
+  "id": "instruments",
+  "title": "Musical Instruments",
+  "prompt": "Name musical instruments",
+  "shortPrompt": "Instruments",
+  "icon": "🎸",
+  "description": "170+ real instruments from Piano & Guitar to Hurdy-Gurdy & Octobass.",
+  "placeholder": "Type an instrument...",
+  "blockedTerms": [
+    "music",
+    "song",
+    "band",
+    "singer",
+    "voice",
+    "microphone",
+    "speaker",
+    "amp",
+    "amplifier",
+    "pick",
+    "stick",
+    "bow"
+  ],
+  "entries": [
+    {
+      "name": "Piano",
+      "aliases": [
+        "Grand Piano",
+        "Upright Piano"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Guitar",
+      "aliases": [
+        "Acoustic Guitar"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Electric Guitar",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Bass Guitar",
+      "aliases": [
+        "Bass",
+        "Electric Bass"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Violin",
+      "aliases": [
+        "Fiddle"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Drums",
+      "aliases": [
+        "Drum Kit",
+        "Drum Set"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Trumpet",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Saxophone",
+      "aliases": [
+        "Sax"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Flute",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Clarinet",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cello",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Harp",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Trombone",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Tuba",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Banjo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Ukulele",
+      "aliases": [
+        "Uke"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Harmonica",
+      "aliases": [
+        "Mouth Organ"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Accordion",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Organ",
+      "aliases": [
+        "Pipe Organ"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Keyboard",
+      "aliases": [
+        "Electric Keyboard"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Synthesizer",
+      "aliases": [
+        "Synth"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Tambourine",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Xylophone",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Bongos",
+      "aliases": [
+        "Bongo"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Bagpipes",
+      "aliases": [
+        "Bagpipe"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Triangle",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cymbals",
+      "aliases": [
+        "Cymbal"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Snare Drum",
+      "aliases": [
+        "Snare"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Bass Drum",
+      "aliases": [
+        "Kick Drum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Viola",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Double Bass",
+      "aliases": [
+        "Upright Bass",
+        "Contrabass"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Oboe",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bassoon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "French Horn",
+      "aliases": [
+        "Horn"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Piccolo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Recorder",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Mandolin",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sitar",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Harpsichord",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Marimba",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Vibraphone",
+      "aliases": [
+        "Vibes"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Glockenspiel",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Timpani",
+      "aliases": [
+        "Kettledrum",
+        "Kettledrums"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Congas",
+      "aliases": [
+        "Conga"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Djembe",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cajon",
+      "aliases": [
+        "Cajón"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Cowbell",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Maracas",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Castanets",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Gong",
+      "aliases": [
+        "Tam-tam"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Chimes",
+      "aliases": [
+        "Tubular Bells"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Steelpan",
+      "aliases": [
+        "Steel Drum",
+        "Steel Drums"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Didgeridoo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Pan Flute",
+      "aliases": [
+        "Panpipes"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Ocarina",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kazoo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lute",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lyre",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Zither",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bugle",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cornet",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Euphonium",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sousaphone",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Keytar",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Melodica",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tabla",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kalimba",
+      "aliases": [
+        "Thumb Piano",
+        "Mbira"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Vuvuzela",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bell",
+      "aliases": [
+        "Handbell"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "English Horn",
+      "aliases": [
+        "Cor Anglais"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Contrabassoon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Flugelhorn",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Alto Saxophone",
+      "aliases": [
+        "Alto Sax"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tenor Saxophone",
+      "aliases": [
+        "Tenor Sax"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Baritone Saxophone",
+      "aliases": [
+        "Bari Sax"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Soprano Saxophone",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bass Clarinet",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Dulcimer",
+      "aliases": [
+        "Appalachian Dulcimer",
+        "Hammered Dulcimer"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Autoharp",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Balalaika",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bouzouki",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Oud",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Koto",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Shamisen",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Erhu",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pipa",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Guzheng",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kora",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Charango",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cuatro",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cavaquinho",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lap Steel Guitar",
+      "aliases": [
+        "Steel Guitar"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Pedal Steel Guitar",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Resonator Guitar",
+      "aliases": [
+        "Dobro"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Theremin",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Celesta",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Clavichord",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Mellotron",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Hammond Organ",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Concertina",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bandoneon",
+      "aliases": [
+        "Bandoneón"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Harmonium",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bodhran",
+      "aliases": [
+        "Bodhrán"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Taiko",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Timbales",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Guiro",
+      "aliases": [
+        "Güiro"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Claves",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cabasa",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Woodblock",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Washboard",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Spoons",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Jew's Harp",
+      "aliases": [
+        "Jaw Harp",
+        "Mouth Harp"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tin Whistle",
+      "aliases": [
+        "Penny Whistle"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Fife",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Shakuhachi",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Duduk",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Shofar",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Alphorn",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Handpan",
+      "aliases": [
+        "Hang Drum"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Singing Bowl",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rainstick",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Whip",
+      "aliases": [
+        "Slapstick"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Hurdy-Gurdy",
+      "aliases": [
+        "Hurdy Gurdy"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Nyckelharpa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Hardanger Fiddle",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Viola da Gamba",
+      "aliases": [
+        "Viol"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Theorbo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Chitarrone",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sarod",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sarangi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Veena",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Santoor",
+      "aliases": [
+        "Santur"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Tanpura",
+      "aliases": [
+        "Tambura"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Domra",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gusli",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Kantele",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Cimbalom",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Yangqin",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Morin Khuur",
+      "aliases": [
+        "Horsehead Fiddle"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Ruan",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gayageum",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Biwa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tiple",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tres",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bandonion",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Basset Horn",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Shawm",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Crumhorn",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sackbut",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Serpent",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ophicleide",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Wagner Tuba",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Mellophone",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Baritone Horn",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ney",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Zurna",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bansuri",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Shehnai",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dizi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Suona",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Hulusi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Khene",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Uilleann Pipes",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Darbuka",
+      "aliases": [
+        "Doumbek"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Riq",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bendir",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Talking Drum",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Udu",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Surdo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pandeiro",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Agogo",
+      "aliases": [
+        "Agogô"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Cuica",
+      "aliases": [
+        "Cuíca"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Berimbau",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Mridangam",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ghatam",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dhol",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dholak",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gamelan",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Angklung",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Glass Harmonica",
+      "aliases": [
+        "Armonica"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Ondes Martenot",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Stylophone",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Otamatone",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Chapman Stick",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Baryton",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Lirone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Arpeggione",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Sarrusophone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Heckelphone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Octobass",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Subcontrabass Flute",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Hyperbass Flute",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Pyrophone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Hydraulophone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Zeusaphone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Trautonium",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Cristal Baschet",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Waterphone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Yaybahar",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Wheelharp",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Qanun",
+      "aliases": [
+        "Kanun"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Kemenche",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kamancheh",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Rebab",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Saz",
+      "aliases": [
+        "Baglama"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Tar",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Setar",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Dutar",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Valiha",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Xalam",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Ngoni",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Balafon",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Marimbula",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bombo Leguero",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Quena",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Zampoña",
+      "aliases": [
+        "Zampona"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Siku",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Pungi",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Vichitra Veena",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Gottuvadhyam",
+      "aliases": [],
+      "tier": 5
+    }
+  ]
+}

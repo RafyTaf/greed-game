@@ -1,0 +1,1437 @@
+{
+  "id": "foods",
+  "title": "Fruits, Vegetables & Herbs",
+  "prompt": "Name fruits, vegetables & herbs",
+  "shortPrompt": "Produce & Herbs",
+  "icon": "🥑",
+  "description": "240+ real fruits, veggies & herbs from Apple & Carrot to Romanesco & Jabuticaba.",
+  "placeholder": "Type a fruit, vegetable, or herb...",
+  "blockedTerms": [
+    "pizza",
+    "burger",
+    "bread",
+    "cheese",
+    "milk",
+    "chicken",
+    "beef",
+    "fish",
+    "pasta",
+    "rice",
+    "sugar",
+    "salt",
+    "cake",
+    "cookie"
+  ],
+  "entries": [
+    {
+      "name": "Apple",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Banana",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Orange",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Strawberry",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Grape",
+      "aliases": [
+        "Grapes"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Watermelon",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Pineapple",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Mango",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Peach",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Pear",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cherry",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Blueberry",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Raspberry",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Blackberry",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Lemon",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Lime",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Coconut",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Avocado",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Tomato",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Potato",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Carrot",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Broccoli",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Spinach",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Lettuce",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Onion",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Garlic",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cucumber",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Corn",
+      "aliases": [
+        "Sweet Corn",
+        "Maize"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Peas",
+      "aliases": [
+        "Green Peas"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Celery",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Bell Pepper",
+      "aliases": [
+        "Pepper",
+        "Sweet Pepper"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Cabbage",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cauliflower",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Mushroom",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Pumpkin",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Zucchini",
+      "aliases": [
+        "Courgette"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Sweet Potato",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Green Bean",
+      "aliases": [
+        "String Bean"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Asparagus",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Kiwi",
+      "aliases": [
+        "Kiwifruit"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Plum",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Grapefruit",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cantaloupe",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Basil",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Mint",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cilantro",
+      "aliases": [
+        "Coriander"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Parsley",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Apricot",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Nectarine",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tangerine",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Clementine",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Mandarin",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Pomegranate",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Papaya",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Guava",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Passion Fruit",
+      "aliases": [
+        "Passionfruit"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Dragon Fruit",
+      "aliases": [
+        "Pitaya"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Fig",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Date",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cranberry",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Honeydew",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lychee",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Plantain",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Rhubarb",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Eggplant",
+      "aliases": [
+        "Aubergine"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Beet",
+      "aliases": [
+        "Beetroot"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Radish",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Turnip",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Squash",
+      "aliases": [
+        "Butternut Squash",
+        "Acorn Squash"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Brussels Sprout",
+      "aliases": [
+        "Brussels Sprouts"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Kale",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Arugula",
+      "aliases": [
+        "Rocket"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Artichoke",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Leek",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Shallot",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Scallion",
+      "aliases": [
+        "Green Onion",
+        "Spring Onion"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Chive",
+      "aliases": [
+        "Chives"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Ginger",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Jalapeno",
+      "aliases": [
+        "Jalapeño"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Habanero",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Chili Pepper",
+      "aliases": [
+        "Chile"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Okra",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Edamame",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Chickpea",
+      "aliases": [
+        "Garbanzo Bean"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Lentil",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Yam",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bok Choy",
+      "aliases": [
+        "Pak Choi"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Watercress",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Fennel",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Dill",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Thyme",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Rosemary",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Oregano",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sage",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bay Leaf",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tarragon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Turmeric",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Horseradish",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Wasabi",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Olive",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Persimmon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Starfruit",
+      "aliases": [
+        "Carambola"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Jackfruit",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Durian",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rambutan",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Mangosteen",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kumquat",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pomelo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Blood Orange",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Yuzu",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bergamot",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Mulberry",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Boysenberry",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Elderberry",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Gooseberry",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Currant",
+      "aliases": [
+        "Blackcurrant",
+        "Redcurrant"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Acai",
+      "aliases": [
+        "Açaí"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Goji Berry",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Quince",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Loquat",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tamarind",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Soursop",
+      "aliases": [
+        "Guanabana"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Cherimoya",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Breadfruit",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Prickly Pear",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Poblano",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Serrano",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cayenne",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Ghost Pepper",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Parsnip",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rutabaga",
+      "aliases": [
+        "Swede"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Kohlrabi",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Celeriac",
+      "aliases": [
+        "Celery Root"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Jicama",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Daikon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Taro",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cassava",
+      "aliases": [
+        "Yuca",
+        "Manioc"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Lotus Root",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bamboo Shoot",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Water Chestnut",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Hearts of Palm",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Swiss Chard",
+      "aliases": [
+        "Chard"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Collard Greens",
+      "aliases": [
+        "Collards"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Mustard Greens",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Endive",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Radicchio",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Escarole",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Broccolini",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Romanesco",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Napa Cabbage",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Spaghetti Squash",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tomatillo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Fava Bean",
+      "aliases": [
+        "Broad Bean"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Lima Bean",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Snap Pea",
+      "aliases": [
+        "Sugar Snap Pea"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Snow Pea",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lemongrass",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Marjoram",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lavender",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Chamomile",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Saffron",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cardamom",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Star Anise",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Longan",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Salak",
+      "aliases": [
+        "Snake Fruit"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Sapodilla",
+      "aliases": [
+        "Chico"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Mamey Sapote",
+      "aliases": [
+        "Mamey"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Black Sapote",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Feijoa",
+      "aliases": [
+        "Pineapple Guava"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Pawpaw",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ackee",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Horned Melon",
+      "aliases": [
+        "Kiwano"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Ugli Fruit",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Buddha's Hand",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Calamansi",
+      "aliases": [
+        "Calamondin"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Finger Lime",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Kaffir Lime",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Cloudberry",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Lingonberry",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Huckleberry",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bilberry",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Miracle Fruit",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Jujube",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Medlar",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Serviceberry",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sea Buckthorn",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Aronia",
+      "aliases": [
+        "Chokeberry"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Chayote",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bitter Melon",
+      "aliases": [
+        "Bitter Gourd"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Nopales",
+      "aliases": [
+        "Cactus Pad"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Salsify",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Scorzonera",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Jerusalem Artichoke",
+      "aliases": [
+        "Sunchoke"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Burdock Root",
+      "aliases": [
+        "Gobo"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Galangal",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Malanga",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ube",
+      "aliases": [
+        "Purple Yam"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Ramps",
+      "aliases": [
+        "Wild Leek"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Fiddlehead",
+      "aliases": [
+        "Fiddlehead Fern"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Samphire",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Purslane",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sorrel",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Chervil",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Lovage",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Savory",
+      "aliases": [
+        "Summer Savory",
+        "Winter Savory"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Epazote",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Shiso",
+      "aliases": [
+        "Perilla"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Fenugreek",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Borage",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Hyssop",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Moringa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tatsoi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Mizuna",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Yu Choy",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gai Lan",
+      "aliases": [
+        "Chinese Broccoli"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Cardoon",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Jabuticaba",
+      "aliases": [
+        "Jaboticaba"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Cupuacu",
+      "aliases": [
+        "Cupuaçu"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Camu Camu",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Lucuma",
+      "aliases": [
+        "Lúcuma"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Lulo",
+      "aliases": [
+        "Naranjilla"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Tamarillo",
+      "aliases": [
+        "Tree Tomato"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Pepino",
+      "aliases": [
+        "Pepino Melon"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Canistel",
+      "aliases": [
+        "Eggfruit"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Santol",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Langsat",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Pulasan",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Marang",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Cempedak",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bilimbi",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bael",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Wood Apple",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Safou",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Marula",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Baobab",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Hala Fruit",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Noni",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Monstera Deliciosa",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Oca",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Ulluco",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Mashua",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Yacon",
+      "aliases": [
+        "Yacón"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Crosne",
+      "aliases": [
+        "Chinese Artichoke"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Skirret",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Rampion",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Good King Henry",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Orache",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Celtuce",
+      "aliases": [
+        "Stem Lettuce"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Komatsuna",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Mache",
+      "aliases": [
+        "Mâche",
+        "Corn Salad"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Culantro",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Houttuynia",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Mitsuba",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Rau Ram",
+      "aliases": [
+        "Vietnamese Coriander"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Pandan",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Curry Leaf",
+      "aliases": [],
+      "tier": 5
+    }
+  ]
+}

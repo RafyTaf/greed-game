@@ -1,0 +1,1323 @@
+{
+  "id": "sports",
+  "title": "Sports & Olympic Events",
+  "prompt": "Name sports & Olympic events",
+  "shortPrompt": "Sports",
+  "icon": "🏅",
+  "description": "180+ sports from Soccer & Boxing to Sepak Takraw & Fierljeppen.",
+  "placeholder": "Type a sport...",
+  "blockedTerms": [
+    "ball",
+    "game",
+    "team",
+    "player",
+    "coach",
+    "stadium",
+    "olympics",
+    "nfl",
+    "nba",
+    "mlb",
+    "nhl",
+    "fifa"
+  ],
+  "entries": [
+    {
+      "name": "Soccer",
+      "aliases": [
+        "Association Football",
+        "Futbol"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Basketball",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Baseball",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "American Football",
+      "aliases": [
+        "Football",
+        "Gridiron"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Tennis",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Golf",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Boxing",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Swimming",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Ice Hockey",
+      "aliases": [
+        "Hockey"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Volleyball",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Track and Field",
+      "aliases": [
+        "Athletics"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Gymnastics",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Wrestling",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cycling",
+      "aliases": [
+        "Biking"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Running",
+      "aliases": [
+        "Sprinting"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Skateboarding",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Surfing",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Skiing",
+      "aliases": [
+        "Alpine Skiing"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Snowboarding",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Bowling",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Table Tennis",
+      "aliases": [
+        "Ping Pong"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Badminton",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cricket",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Rugby",
+      "aliases": [
+        "Rugby Union",
+        "Rugby League"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Softball",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Lacrosse",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Karate",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Judo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Taekwondo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Mixed Martial Arts",
+      "aliases": [
+        "MMA"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Archery",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Fencing",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Diving",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Rowing",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Figure Skating",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Pickleball",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Marathon",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Field Hockey",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Water Polo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Handball",
+      "aliases": [
+        "Team Handball"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Beach Volleyball",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Weightlifting",
+      "aliases": [
+        "Olympic Weightlifting"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Powerlifting",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "CrossFit",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Triathlon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Canoeing",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kayaking",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sailing",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Equestrian",
+      "aliases": [
+        "Horseback Riding",
+        "Show Jumping"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Polo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Squash",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Racquetball",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Dodgeball",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kickball",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Ultimate Frisbee",
+      "aliases": [
+        "Ultimate"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Disc Golf",
+      "aliases": [
+        "Frisbee Golf"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Darts",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Billiards",
+      "aliases": [
+        "Pool",
+        "Eight-Ball"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Snooker",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cheerleading",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Rock Climbing",
+      "aliases": [
+        "Sport Climbing",
+        "Climbing",
+        "Bouldering"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Curling",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bobsled",
+      "aliases": [
+        "Bobsleigh"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Luge",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Skeleton",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Speed Skating",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cross-Country Skiing",
+      "aliases": [
+        "Nordic Skiing"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Biathlon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Ski Jumping",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Formula 1",
+      "aliases": [
+        "F1",
+        "Auto Racing",
+        "Motorsport"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "NASCAR",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Motocross",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "BMX",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Mountain Biking",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Brazilian Jiu-Jitsu",
+      "aliases": [
+        "BJJ",
+        "Jiu-Jitsu"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Muay Thai",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kickboxing",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sumo",
+      "aliases": [
+        "Sumo Wrestling"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Kung Fu",
+      "aliases": [
+        "Wushu"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Shooting",
+      "aliases": [
+        "Target Shooting",
+        "Skeet Shooting",
+        "Trap Shooting"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Rodeo",
+      "aliases": [
+        "Bull Riding"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Horse Racing",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Parkour",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Breakdancing",
+      "aliases": [
+        "Breaking"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Artistic Swimming",
+      "aliases": [
+        "Synchronized Swimming"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Flag Football",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Futsal",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cornhole",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bocce",
+      "aliases": [
+        "Bocce Ball"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Decathlon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Heptathlon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pentathlon",
+      "aliases": [
+        "Modern Pentathlon"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Pole Vault",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "High Jump",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Long Jump",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Triple Jump",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Shot Put",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Discus",
+      "aliases": [
+        "Discus Throw"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Javelin",
+      "aliases": [
+        "Javelin Throw"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Hammer Throw",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Hurdles",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Steeplechase",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Race Walking",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rhythmic Gymnastics",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Trampoline",
+      "aliases": [
+        "Trampolining"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Freestyle Skiing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Nordic Combined",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Short Track Speed Skating",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Australian Rules Football",
+      "aliases": [
+        "AFL",
+        "Aussie Rules"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Gaelic Football",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Hurling",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Netball",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Padel",
+      "aliases": [
+        "Padel Tennis"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Jai Alai",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Floorball",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bandy",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Roller Hockey",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Roller Derby",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Inline Skating",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Paddleboarding",
+      "aliases": [
+        "SUP",
+        "Stand-Up Paddleboarding"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Windsurfing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kitesurfing",
+      "aliases": [
+        "Kiteboarding"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Wakeboarding",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Water Skiing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Freediving",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Scuba Diving",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Dressage",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Eventing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Aikido",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kendo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sambo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Capoeira",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Krav Maga",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Croquet",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lawn Bowls",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Petanque",
+      "aliases": [
+        "Pétanque"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Shuffleboard",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Horseshoes",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Spikeball",
+      "aliases": [
+        "Roundnet"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tug of War",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Arm Wrestling",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Strongman",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bodybuilding",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Orienteering",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rally",
+      "aliases": [
+        "Rallying"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Karting",
+      "aliases": [
+        "Go-Karting"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Drag Racing",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Drifting",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Slalom",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sepak Takraw",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Kabaddi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Korfball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Fistball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Camogie",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Shinty",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Buzkashi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pato",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Teqball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Footgolf",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Chess Boxing",
+      "aliases": [
+        "Chessboxing"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Underwater Hockey",
+      "aliases": [
+        "Octopush"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Underwater Rugby",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Canoe Polo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dragon Boat",
+      "aliases": [
+        "Dragon Boating"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Outrigger Canoe",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Skimboarding",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bodyboarding",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Cliff Diving",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ice Climbing",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ski Mountaineering",
+      "aliases": [
+        "Skimo"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Telemark Skiing",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Snowshoeing",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sled Dog Racing",
+      "aliases": [
+        "Mushing"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Cycle Ball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Artistic Cycling",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Cyclocross",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Track Cycling",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Keirin",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Velodrome",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Savate",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Lethwei",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pencak Silat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Eskrima",
+      "aliases": [
+        "Arnis",
+        "Kali"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Hapkido",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Wing Chun",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sanda",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Glima",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Kushti",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Oil Wrestling",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Wiffle Ball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Four Square",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tetherball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gaga Ball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Broomball",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Ringette",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Speedway",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Air Racing",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gliding",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Paragliding",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Skydiving",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "BASE Jumping",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Wingsuit Flying",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Basque Pelota",
+      "aliases": [
+        "Pelota"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Real Tennis",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Rackets",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Fives",
+      "aliases": [
+        "Eton Fives",
+        "Rugby Fives"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Cestoball",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Tchoukball",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kin-Ball",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bossaball",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Jombola",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kho Kho",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Mallakhamb",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Chinlone",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bola",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Calcio Storico",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Hornussen",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Schwingen",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Pesapallo",
+      "aliases": [
+        "Pesäpallo"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Brannboll",
+      "aliases": [
+        "Brännboll"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Vigoro",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Stoolball",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Rounders",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kubb",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Molkky",
+      "aliases": [
+        "Mölkky"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Skittles",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Quoits",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Jousting",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Tent Pegging",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Falconry",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Fierljeppen",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kite Fighting",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Pigeon Racing",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Wife Carrying",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Swamp Soccer",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Yukigassen",
+      "aliases": [],
+      "tier": 5
+    }
+  ]
+}

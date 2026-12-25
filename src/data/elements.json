@@ -1,0 +1,869 @@
+{
+  "id": "elements",
+  "title": "Chemical Elements",
+  "prompt": "Name chemical elements",
+  "shortPrompt": "Elements",
+  "icon": "⚗️",
+  "description": "All 118 IUPAC elements — names or atomic symbols accepted.",
+  "placeholder": "Type an element or symbol (e.g. Gold, Au)...",
+  "allowSingleCharAlias": true,
+  "blockedTerms": [
+    "water",
+    "steel",
+    "brass",
+    "bronze",
+    "plastic",
+    "glass",
+    "diamond",
+    "salt",
+    "air",
+    "fire",
+    "earth",
+    "kryptonite",
+    "vibranium",
+    "adamantium"
+  ],
+  "entries": [
+    {
+      "name": "Hydrogen",
+      "aliases": [
+        "H"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Helium",
+      "aliases": [
+        "He"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Lithium",
+      "aliases": [
+        "Li"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Beryllium",
+      "aliases": [
+        "Be"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Boron",
+      "aliases": [
+        "B"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Carbon",
+      "aliases": [
+        "C"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Nitrogen",
+      "aliases": [
+        "N"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Oxygen",
+      "aliases": [
+        "O"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Fluorine",
+      "aliases": [
+        "F"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Neon",
+      "aliases": [
+        "Ne"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Sodium",
+      "aliases": [
+        "Na",
+        "Natrium"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Magnesium",
+      "aliases": [
+        "Mg"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Aluminum",
+      "aliases": [
+        "Al",
+        "Aluminium"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Silicon",
+      "aliases": [
+        "Si"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Phosphorus",
+      "aliases": [
+        "P"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Sulfur",
+      "aliases": [
+        "S",
+        "Sulphur"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Chlorine",
+      "aliases": [
+        "Cl"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Argon",
+      "aliases": [
+        "Ar"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Potassium",
+      "aliases": [
+        "K",
+        "Kalium"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Calcium",
+      "aliases": [
+        "Ca"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Scandium",
+      "aliases": [
+        "Sc"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Titanium",
+      "aliases": [
+        "Ti"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Vanadium",
+      "aliases": [
+        "V"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Chromium",
+      "aliases": [
+        "Cr"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Manganese",
+      "aliases": [
+        "Mn"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Iron",
+      "aliases": [
+        "Fe",
+        "Ferrum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Cobalt",
+      "aliases": [
+        "Co"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Nickel",
+      "aliases": [
+        "Ni"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Copper",
+      "aliases": [
+        "Cu",
+        "Cuprum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Zinc",
+      "aliases": [
+        "Zn"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Gallium",
+      "aliases": [
+        "Ga"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Germanium",
+      "aliases": [
+        "Ge"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Arsenic",
+      "aliases": [
+        "As"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Selenium",
+      "aliases": [
+        "Se"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Bromine",
+      "aliases": [
+        "Br"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Krypton",
+      "aliases": [
+        "Kr"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Rubidium",
+      "aliases": [
+        "Rb"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Strontium",
+      "aliases": [
+        "Sr"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Yttrium",
+      "aliases": [
+        "Y"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Zirconium",
+      "aliases": [
+        "Zr"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Niobium",
+      "aliases": [
+        "Nb"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Molybdenum",
+      "aliases": [
+        "Mo"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Technetium",
+      "aliases": [
+        "Tc"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Ruthenium",
+      "aliases": [
+        "Ru"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Rhodium",
+      "aliases": [
+        "Rh"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Palladium",
+      "aliases": [
+        "Pd"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Silver",
+      "aliases": [
+        "Ag",
+        "Argentum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Cadmium",
+      "aliases": [
+        "Cd"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Indium",
+      "aliases": [
+        "In"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tin",
+      "aliases": [
+        "Sn",
+        "Stannum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Antimony",
+      "aliases": [
+        "Sb",
+        "Stibium"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Tellurium",
+      "aliases": [
+        "Te"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Iodine",
+      "aliases": [
+        "I"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Xenon",
+      "aliases": [
+        "Xe"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Cesium",
+      "aliases": [
+        "Cs",
+        "Caesium"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Barium",
+      "aliases": [
+        "Ba"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Lanthanum",
+      "aliases": [
+        "La"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Cerium",
+      "aliases": [
+        "Ce"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Praseodymium",
+      "aliases": [
+        "Pr"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Neodymium",
+      "aliases": [
+        "Nd"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Promethium",
+      "aliases": [
+        "Pm"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Samarium",
+      "aliases": [
+        "Sm"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Europium",
+      "aliases": [
+        "Eu"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Gadolinium",
+      "aliases": [
+        "Gd"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Terbium",
+      "aliases": [
+        "Tb"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Dysprosium",
+      "aliases": [
+        "Dy"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Holmium",
+      "aliases": [
+        "Ho"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Erbium",
+      "aliases": [
+        "Er"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Thulium",
+      "aliases": [
+        "Tm"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Ytterbium",
+      "aliases": [
+        "Yb"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Lutetium",
+      "aliases": [
+        "Lu"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Hafnium",
+      "aliases": [
+        "Hf"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Tantalum",
+      "aliases": [
+        "Ta"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Tungsten",
+      "aliases": [
+        "W",
+        "Wolfram"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Rhenium",
+      "aliases": [
+        "Re"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Osmium",
+      "aliases": [
+        "Os"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Iridium",
+      "aliases": [
+        "Ir"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Platinum",
+      "aliases": [
+        "Pt"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Gold",
+      "aliases": [
+        "Au",
+        "Aurum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Mercury",
+      "aliases": [
+        "Hg",
+        "Quicksilver",
+        "Hydrargyrum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Thallium",
+      "aliases": [
+        "Tl"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Lead",
+      "aliases": [
+        "Pb",
+        "Plumbum"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Bismuth",
+      "aliases": [
+        "Bi"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Polonium",
+      "aliases": [
+        "Po"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Astatine",
+      "aliases": [
+        "At"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Radon",
+      "aliases": [
+        "Rn"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Francium",
+      "aliases": [
+        "Fr"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Radium",
+      "aliases": [
+        "Ra"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Actinium",
+      "aliases": [
+        "Ac"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Thorium",
+      "aliases": [
+        "Th"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Protactinium",
+      "aliases": [
+        "Pa"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Uranium",
+      "aliases": [
+        "U"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Neptunium",
+      "aliases": [
+        "Np"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Plutonium",
+      "aliases": [
+        "Pu"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Americium",
+      "aliases": [
+        "Am"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Curium",
+      "aliases": [
+        "Cm"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Berkelium",
+      "aliases": [
+        "Bk"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Californium",
+      "aliases": [
+        "Cf"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Einsteinium",
+      "aliases": [
+        "Es"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Fermium",
+      "aliases": [
+        "Fm"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Mendelevium",
+      "aliases": [
+        "Md"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Nobelium",
+      "aliases": [
+        "No"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Lawrencium",
+      "aliases": [
+        "Lr"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Rutherfordium",
+      "aliases": [
+        "Rf"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Dubnium",
+      "aliases": [
+        "Db"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Seaborgium",
+      "aliases": [
+        "Sg"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Bohrium",
+      "aliases": [
+        "Bh"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Hassium",
+      "aliases": [
+        "Hs"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Meitnerium",
+      "aliases": [
+        "Mt"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Darmstadtium",
+      "aliases": [
+        "Ds"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Roentgenium",
+      "aliases": [
+        "Rg"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Copernicium",
+      "aliases": [
+        "Cn"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Nihonium",
+      "aliases": [
+        "Nh"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Flerovium",
+      "aliases": [
+        "Fl"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Moscovium",
+      "aliases": [
+        "Mc"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Livermorium",
+      "aliases": [
+        "Lv"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Tennessine",
+      "aliases": [
+        "Ts"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Oganesson",
+      "aliases": [
+        "Og"
+      ],
+      "tier": 4
+    }
+  ]
+}

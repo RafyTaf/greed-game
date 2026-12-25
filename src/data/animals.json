@@ -1,0 +1,1963 @@
+{
+  "id": "animals",
+  "title": "Wild Animals",
+  "prompt": "Name wild animals",
+  "shortPrompt": "Wild Animals",
+  "icon": "🦁",
+  "description": "290+ real wild animals from Lion & Shark to Okapi, Kakapo & Saola.",
+  "placeholder": "Type an animal...",
+  "blockedTerms": [
+    "dog",
+    "cat",
+    "pet",
+    "dragon",
+    "unicorn",
+    "phoenix",
+    "griffin",
+    "bigfoot",
+    "yeti",
+    "dinosaur",
+    "t-rex",
+    "pikachu"
+  ],
+  "entries": [
+    {
+      "name": "Lion",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Tiger",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Bear",
+      "aliases": [
+        "Grizzly Bear",
+        "Brown Bear",
+        "Black Bear"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Elephant",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Giraffe",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Zebra",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Monkey",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Gorilla",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Chimpanzee",
+      "aliases": [
+        "Chimp"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Wolf",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Fox",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Deer",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Kangaroo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Koala",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Panda",
+      "aliases": [
+        "Giant Panda"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Polar Bear",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Hippopotamus",
+      "aliases": [
+        "Hippo"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Rhinoceros",
+      "aliases": [
+        "Rhino"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Cheetah",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Leopard",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Jaguar",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Cougar",
+      "aliases": [
+        "Mountain Lion",
+        "Puma"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Crocodile",
+      "aliases": [
+        "Croc"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Alligator",
+      "aliases": [
+        "Gator"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Snake",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Turtle",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Tortoise",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Frog",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Shark",
+      "aliases": [
+        "Great White Shark"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Whale",
+      "aliases": [
+        "Blue Whale"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Dolphin",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Octopus",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Penguin",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Eagle",
+      "aliases": [
+        "Bald Eagle"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Owl",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Hawk",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Flamingo",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Parrot",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Peacock",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Rabbit",
+      "aliases": [
+        "Bunny"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Squirrel",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Raccoon",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Skunk",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Bat",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Mouse",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Rat",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Camel",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Horse",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Moose",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Buffalo",
+      "aliases": [
+        "Bison"
+      ],
+      "tier": 1
+    },
+    {
+      "name": "Seal",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Walrus",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Otter",
+      "aliases": [],
+      "tier": 1
+    },
+    {
+      "name": "Orangutan",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Baboon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lemur",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Sloth",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Armadillo",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Anteater",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Hedgehog",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Porcupine",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Beaver",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Badger",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Wolverine",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Weasel",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Ferret",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Mink",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Hyena",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Coyote",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Jackal",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Bobcat",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lynx",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Ocelot",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Panther",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Snow Leopard",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Gazelle",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Antelope",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Wildebeest",
+      "aliases": [
+        "Gnu"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Elk",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Reindeer",
+      "aliases": [
+        "Caribou"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Llama",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Alpaca",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Yak",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Boar",
+      "aliases": [
+        "Wild Boar"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Warthog",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Meerkat",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Mongoose",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Platypus",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Wombat",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tasmanian Devil",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Opossum",
+      "aliases": [
+        "Possum"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Chipmunk",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Prairie Dog",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Groundhog",
+      "aliases": [
+        "Woodchuck"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Marmot",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Mole",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Shrew",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Capybara",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Chinchilla",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Manatee",
+      "aliases": [
+        "Sea Cow"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Narwhal",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Orca",
+      "aliases": [
+        "Killer Whale"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Beluga",
+      "aliases": [
+        "Beluga Whale"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Sea Lion",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Squid",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Jellyfish",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Starfish",
+      "aliases": [
+        "Sea Star"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Crab",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Lobster",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Stingray",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Manta Ray",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Seahorse",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Swordfish",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Piranha",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Barracuda",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Eel",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Komodo Dragon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Iguana",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Chameleon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Gecko",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Cobra",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Python",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Anaconda",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Rattlesnake",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Viper",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Boa Constrictor",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Toad",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Salamander",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Newt",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Falcon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Vulture",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Condor",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Ostrich",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Emu",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Pelican",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Toucan",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Hummingbird",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Woodpecker",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Crow",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Raven",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Pigeon",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Seagull",
+      "aliases": [
+        "Gull"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Swan",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Goose",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Duck",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Stork",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Heron",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Crane",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Puffin",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Albatross",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Kiwi",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Scorpion",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Tarantula",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Praying Mantis",
+      "aliases": [
+        "Mantis"
+      ],
+      "tier": 2
+    },
+    {
+      "name": "Dragonfly",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Butterfly",
+      "aliases": [],
+      "tier": 2
+    },
+    {
+      "name": "Red Panda",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tapir",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Okapi",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Aardvark",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pangolin",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Echidna",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Wallaby",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Quokka",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sugar Glider",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Fennec Fox",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Arctic Fox",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Dingo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Caracal",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Serval",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Clouded Leopard",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Gibbon",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Mandrill",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Macaque",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Capuchin",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Howler Monkey",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Spider Monkey",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Marmoset",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tamarin",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Tarsier",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Loris",
+      "aliases": [
+        "Slow Loris"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Ibex",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Impala",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kudu",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Oryx",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Springbok",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Chamois",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Musk Ox",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pronghorn",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Vicuna",
+      "aliases": [
+        "Vicuña"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Guanaco",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Peccary",
+      "aliases": [
+        "Javelina"
+      ],
+      "tier": 3
+    },
+    {
+      "name": "Dugong",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Porpoise",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Hammerhead Shark",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Whale Shark",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Anglerfish",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Clownfish",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pufferfish",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lionfish",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cuttlefish",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Nautilus",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Moray Eel",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Axolotl",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Gila Monster",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Monitor Lizard",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Skink",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Anole",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Basilisk",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Caiman",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Gharial",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Black Mamba",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Taipan",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Krait",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Sidewinder",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Copperhead",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cottonmouth",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cassowary",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Rhea",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Secretary Bird",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Shoebill",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kookaburra",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Macaw",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cockatoo",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kingfisher",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Magpie",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Starling",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Osprey",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Kestrel",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Harpy Eagle",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Ibis",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Spoonbill",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cormorant",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Frigatebird",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Roadrunner",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Quail",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Pheasant",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Partridge",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Grouse",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Lyrebird",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Bird of Paradise",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Cicada",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Firefly",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Centipede",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Millipede",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Dung Beetle",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Stag Beetle",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Horseshoe Crab",
+      "aliases": [],
+      "tier": 3
+    },
+    {
+      "name": "Fossa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Binturong",
+      "aliases": [
+        "Bearcat"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Coati",
+      "aliases": [
+        "Coatimundi"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Kinkajou",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Civet",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Genet",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bongo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dik-Dik",
+      "aliases": [
+        "Dik Dik"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Gerenuk",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Saiga",
+      "aliases": [
+        "Saiga Antelope"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Takin",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gaur",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Anoa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Babirusa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Chevrotain",
+      "aliases": [
+        "Mouse Deer"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Hyrax",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tenrec",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Solenodon",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Numbat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bilby",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Quoll",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bandicoot",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Cuscus",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tree Kangaroo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Jerboa",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pika",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Agouti",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pacarana",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Mara",
+      "aliases": [
+        "Patagonian Mara"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Naked Mole Rat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Aye-Aye",
+      "aliases": [
+        "Aye Aye"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Indri",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sifaka",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Galago",
+      "aliases": [
+        "Bushbaby"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Proboscis Monkey",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Uakari",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Gelada",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Colugo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Maned Wolf",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Dhole",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bush Dog",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Raccoon Dog",
+      "aliases": [
+        "Tanuki"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Margay",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Jaguarundi",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pallas's Cat",
+      "aliases": [
+        "Manul"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Fishing Cat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sand Cat",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sun Bear",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Spectacled Bear",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sloth Bear",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Vaquita",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Coelacanth",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Blobfish",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Oarfish",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Mantis Shrimp",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Pistol Shrimp",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Sea Pig",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Tuatara",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Thorny Devil",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Frilled Lizard",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Caecilian",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Hellbender",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Olm",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Kakapo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Hoatzin",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Potoo",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bowerbird",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Kea",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Takahe",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Bustard",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Jacana",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Auk",
+      "aliases": [],
+      "tier": 4
+    },
+    {
+      "name": "Booby",
+      "aliases": [
+        "Blue-Footed Booby"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Tardigrade",
+      "aliases": [
+        "Water Bear"
+      ],
+      "tier": 4
+    },
+    {
+      "name": "Saola",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Aardwolf",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Zorilla",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Tayra",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Grison",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Linsang",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Olinguito",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Cacomistle",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Desman",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kowari",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Dunnart",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Potoroo",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bettong",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Monito del Monte",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Pichiciego",
+      "aliases": [
+        "Pink Fairy Armadillo"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Tamandua",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Sengi",
+      "aliases": [
+        "Elephant Shrew"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Gundi",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Springhare",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Viscacha",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Tuco-Tuco",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Degu",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Hutias",
+      "aliases": [
+        "Hutia"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Kodkod",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Oncilla",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Iriomote Cat",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Vampire Squid",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Barreleye",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Sarcastic Fringehead",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Goblin Shark",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Frilled Shark",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bichir",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Lungfish",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Matamata",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Bearded Reedling",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Oilbird",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Frogmouth",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Kagu",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Sunbittern",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Seriema",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Vanga",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Quetzal",
+      "aliases": [
+        "Resplendent Quetzal"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Motmot",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Trogon",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Velvet Worm",
+      "aliases": [],
+      "tier": 5
+    },
+    {
+      "name": "Solifuge",
+      "aliases": [
+        "Camel Spider"
+      ],
+      "tier": 5
+    },
+    {
+      "name": "Whip Scorpion",
+      "aliases": [
+        "Vinegaroon"
+      ],
+      "tier": 5
+    }
+  ]
+}
